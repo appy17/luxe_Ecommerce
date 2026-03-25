@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body {
+   bg-background-light dark:bg-background-dark;
+}
+colors: {
+  bg: {
+    light: "#f7f7f7",
+    dark: "#191919",
+  }
+}
